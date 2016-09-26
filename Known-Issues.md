@@ -11,9 +11,9 @@
 - Shaders
 
 All materials depend on a single **techset**, and all techsets depend on up to 130 different techniques, as seen below:
-![alt text](http://i.imgur.com/91NJeXZ.png "Techset Dependency Tree")
+![alt text](resource/techset_tree.png "Techset Dependency Tree")
 
 Furthermore, all **techniques** depend on a single vertex shader, pixel shader, and statemap, as seen below:
-![alt text](http://i.imgur.com/SPgJZjd.png "Technique Dependency Tree")
+![alt text](resource/technique_tree.png "Technique Dependency Tree")
 
 The issue lies in the fact that technique source are extremely difficult to rebuilt from compiled game data, with statemaps being arguably even more difficult than that. As a result, it is currently unknown if these materials will ever be drawn correctly. 
