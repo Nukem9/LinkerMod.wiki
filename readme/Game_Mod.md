@@ -1,7 +1,7 @@
 ***IMPORTANT INFORMATION FOR MODDERS:
 DO NOT PACKAGE GAME_MOD WITH YOUR MOD – REFER TO THE GITHUB DOWNLOAD LINK BELOW AND PROVIDE DOWNLOAD & INSTALLATION 	INSTRUCTIONS***
 
-Game_Mod is a special modification for Call of Duty: Black Ops that allows users to play custom maps, enables the developer console, adds a menu option to load mods, etc. developed by Nukem & myself.
+Game_Mod is a special modification for Call of Duty: Black Ops that allows users to play custom maps, enables the developer console, adds a menu option to load mods, etc. developed by Nukem & SE2Dev.
 
 ### Requirements:
 + Call of Duty: Black Ops (Steam - PC)
