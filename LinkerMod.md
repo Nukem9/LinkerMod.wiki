@@ -1,7 +1,7 @@
 ***IMPORTANT INFORMATION FOR MODDERS:
 DO NOT PACKAGE GAME_MOD WITH YOUR MOD – REFER TO THE GITHUB DOWNLOAD LINK BELOW AND PROVIDE DOWNLOAD & INSTALLATION 	INSTRUCTIONS***
 
-Game_Mod is a special modification for Call of Duty: Black Ops that allows users to play custom maps, enables the developer console, adds a menu option to load mods, etc. developed by Nukem & SE2Dev.
+LinkerMod is a special modification for the Call of Duty: Black Ops Mod Tools that allows users to create custom maps, and improves numerous features of the mod tools. (Developed by Nukem & SE2Dev)
 
 ### Requirements:
 + [Call of Duty: Black Ops](http://store.steampowered.com/agecheck/app/42700/) (Steam - PC)*
