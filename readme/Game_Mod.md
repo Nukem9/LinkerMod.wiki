@@ -7,7 +7,7 @@ Game_Mod is a special modification for Call of Duty: Black Ops that allows users
 + [Call of Duty: Black Ops](http://store.steampowered.com/agecheck/app/42700/) (Steam - PC)*
 + [Visual Studio 2013 Redistributable (32-bit)](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 
-*Note: The German version of the game does not work with Game_Mod
+**Note\*: The German version of the game does not work with Game_Mod**
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
