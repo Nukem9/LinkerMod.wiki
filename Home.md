@@ -1,4 +1,4 @@
-# LinkerMod
+# LinkerMod (Project)
 ###### Enhancements for Call of Duty: Black Ops' Mod Tools
 
 ## Components
