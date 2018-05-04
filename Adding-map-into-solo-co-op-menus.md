@@ -1,5 +1,5 @@
 # Setting up your map properly for co-op lobby and in solo menu
-## Bby HitmanVere with files provided by SE2Dev
+## By HitmanVere with files provided by SE2Dev
 
 First, you need to create these folders and files:\
 	- modname/maps/mapsTable.csv\
