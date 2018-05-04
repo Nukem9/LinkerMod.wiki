@@ -1,5 +1,5 @@
 # Setting up your map properly for co-op lobby and in solo menu
-# Written by HitmanVere with files provided by SE2Dev
+## Bby HitmanVere with files provided by SE2Dev
 
 First, you need to create these folders and files:\
 	- modname/maps/mapsTable.csv\
@@ -62,10 +62,10 @@ Now open mod.str and paste these in:
 //  as being untranslated.)
 //
 
-// REFERENCE       "LEVEL_PALCE_HODLER_CAPS"
+// REFERENCE       "LEVEL_PLACE_HOLDER_CAPS"
 // LANG_ENGLISH    "Hold ^3[{+activate}]^7 to buy Can-dolier [Cost: &&1]"
 // 
-// REFERENCE       "LEVEL_PALCE_HODLER_DESC"
+// REFERENCE       "LEVEL_PLACE_HOLDER_DESC"
 // LANG_ENGLISH    "Hold ^3[{+activate}]^7 to buy Damage-ade [Cost: &&1]"
 
 VERSION             "1"
