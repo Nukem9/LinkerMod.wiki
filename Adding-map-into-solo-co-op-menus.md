@@ -1,21 +1,21 @@
 # Setting up your map properly for co-op lobby and in solo menu
 ## By HitmanVere with files provided by SE2Dev
 
-First, you need to create these folders and files:\
-	- modname/maps/mapsTable.csv\
-	- modname/localizedstrings/mod.str\
-	- modname/mod.arena\
-Note: Replace modname with your map's name.
+First, you need to create these folders and files:
++ `<modname>/maps/mapsTable.csv`
++ `<modname>/localizedstrings/mod.str`
++ `<modname>/mod.arena`
+Note: Replace <modname> with your map's name.
 
 Include these lines in mod.csv:
 ```
+stringtable,maps\mapsTable.csv
 rawfile,mod.arena
 localize,mod
-stringtable,maps\mapsTable.csv
 ```
 Note: Doing this will include mapsTable.csv and mod.str inside mod.ff, but will not include mod.arena. You need to drop that file in any IWD (or keep it in root folder, IWD is just cleaner)
 
-Let's start with mapsTable.csv.\
+Let's start with `mapsTable.csv`.\
 Open the file and drop these lines in:
 ```
 # Map Data Table,,,,,,,,,,,,
@@ -39,15 +39,19 @@ locked,,,MPUI_LOCKED_MODE,loadscreen_locked,,MENU_LOCKED_MODE_DESC,11,locked,,,,
 zombie_test,,,MOD_LEVEL_TEST_CAPS,preview_zombie_test,,MOD_PREVIEW_TEST_CAPS,12,,,,,
 ```
 
-Last line is what you want to change. Let's go over what everything does.\
-	- zombie_test = Map/Console name of your map\
-	- MOD_LEVEL_TEST_CAPS = The mapname when selecting map in solo/co-op, also shows in co-op lobby at bottom of map image\
-	- preview_zombie_test = The square image when selecting map in solo/co-op, also shows in co-op lobby. Remember to include this in mod.csv using `material,preview_zombie_test`\
-	- MOD_PREVIEW_TEST_CAPS = Description of the map when selecting in solo-co-op\
-Note: Change test parts to what you want/need to have, but remember what you set them as for other files.\
+Last line is what you want to change. Let's go over what everything does.
+
+| File                  | Description                                                                                                                                            |
+| :--------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `zombie_test`           | Map/Console name of your map                                                                                                                           |
+| `MOD_LEVEL_TEST_CAPS`   | The mapname when selecting map in solo/co-op, also shows in co-op lobby at bottom of map image                                                         |
+| `preview_zombie_test`   | The square image when selecting map in solo/co-op, also shows in co-op lobby. Remember to include this in mod.csv using `material,preview_zombie_test` |
+| `MOD_PREVIEW_TEST_CAPS` | Description of the map when selecting in solo-co-op                                                                                                    |
+
+Note: Change test parts to what you want/need to have, but remember what you set them as for other files.
 Other Note: Do not remove MOD_ prefix as that is needed since localized string file is called mod.str.
 
-Now open mod.str and paste these in:
+Now open `mod.str` and paste these in:
 
 ```
 // Note to translators:
