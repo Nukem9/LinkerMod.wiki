@@ -47,7 +47,7 @@ Last line is what you want to change. Let's go over what everything does.
 | `zombie_test`           | Map/Console name of your map                                                                                                                           |
 | `MOD_LEVEL_TEST_CAPS`   | The mapname when selecting map in solo/co-op, also shows in co-op lobby at bottom of map image                                                         |
 | `preview_zombie_test`   | The square image when selecting map in solo/co-op, also shows in co-op lobby. Remember to include this in mod.csv using `material,preview_zombie_test` |
-| `MOD_PREVIEW_TEST_CAPS` | Description of the map when selecting in solo-co-op                                                                                                    |
+| `MOD_PREVIEW_TEST_CAPS` | Description of the map when selecting in solo/co-op                                                                                                    |
 
 Note: Change test parts to what you want/need to have, but remember what you set them as for other files.
 Other Note: Do not remove MOD_ prefix as that is needed since localized string file is called mod.str.
