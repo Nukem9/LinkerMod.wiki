@@ -5,6 +5,7 @@ First, you need to create these folders and files:
 + `<modname>/maps/mapsTable.csv`
 + `<modname>/localizedstrings/mod.str`
 + `<modname>/mod.arena`
+
 Note: Replace <modname> with your map's name.
 
 Include these lines in mod.csv:
