@@ -24,6 +24,6 @@ SOFTWARE.
 1. Rename CoDWaWRadiant.exe to CoDBORadiant.exe
 1. Place all 3 EXE files in <Black Ops Game Root>/bin
 1. Unzip the contents of the LinkerMod zip file into <Black Ops Game Root>, overwriting any files it asks about
-1. If this is your first time setting up the mod tools, navigate to <Black Ops Game Root>/bin/scripts and run setup.bat (this can take a really long time)
+1. If this is your first time setting up the mod tools, navigate to <Black Ops Game Root>/bin/scripts and run setup.bat (this can take a really long time, if it autocloses, run your game install until it loads into the menu, then close and try again)
 1. If you want to create content for zombie mode you will need to download / set up the zombie models yourself
 
