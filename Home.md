@@ -7,7 +7,7 @@
 - Radiant (Mod)
 - CoD2Map (Mod)
 - CoD2Rad (Mod)
-- [https://github.com/Nukem9/LinkerMod/wiki/LinkerMod](LinkerMod)
+- [LinkerMod](https://github.com/Nukem9/LinkerMod/wiki/LinkerMod)
 
 ## Requirements
 - [Call of Duty: Black Ops](http://store.steampowered.com/app/42700/)
