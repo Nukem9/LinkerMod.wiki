@@ -18,14 +18,7 @@ Color Codes:\
 Example:\
 "5th Halloween" would be White, the default, but "^@5th Halloween" would be Brown-Orange
 
-Before:\
-![](https://cdn.discordapp.com/attachments/868600140880023592/868600176942649464/Without_Color.png)\
-After:\
-![](https://cdn.discordapp.com/attachments/868600140880023592/868600172278587472/With_Color.png)
-
 You can also use multiple colors at once
 
 Example:\
-"^=Ice ^8& ^1Fire" would show as
-
-![](https://cdn.discordapp.com/attachments/868600140880023592/868674374746669056/Ice__Fire.png)
+"^=Ice ^8& ^1Fire"
